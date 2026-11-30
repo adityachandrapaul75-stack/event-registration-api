@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+nbproject/private/
+.nb-gradle/
+cookies.txt
+application-local.properties
